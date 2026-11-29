@@ -1,0 +1,9 @@
+{
+  "name": "Apna Bazaar - Dobian Swabi",
+  "short_name": "Apna Bazaar",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#075b37",
+  "description": "Local Marketplace & Skilled Workers"
+}
